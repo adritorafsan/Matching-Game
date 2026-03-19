@@ -9,7 +9,7 @@ const GameHeader = ({score,moves,onClick}) => {
         <p className=" text-xl text-center font-medium text-gray-300 max-w-[40%]"> Score : <span className="text-violet-800 text-3xl">{score}</span></p>
         <p className=" text-xl text-center font-medium text-gray-300 max-w-[40%]"> Moves : <span className="text-violet-800 text-3xl">{moves}</span></p>
         </div>
-        <button onClick={onClick}  className=" text-white text-lg font-medium bg-violet-800 rounded-xl px-2 py-3 ">New Game</button>
+        <button onClick={onClick}  className="cursor-pointer text-white text-lg font-medium bg-violet-800 rounded-xl px-2 py-3 ">New Game</button>
     </div>
   )
 }
